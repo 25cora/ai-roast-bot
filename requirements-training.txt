@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib==3.10.9
+pillow==12.2.0
+scipy==1.17.1
