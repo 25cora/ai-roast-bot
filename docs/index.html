@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marcel’s university AI project combining OpenCV, two Keras CNNs and local Llama 3.">
+  <title>AI Roast Bot | Marcel’s AI portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#top">Marcel <span>/</span> Project portfolio</a>
+    <nav aria-label="Project sections">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#results">Results</a>
+    </nav>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">University AI project</p>
+        <h1 id="title">AI Roast<br>Bot<span>.</span></h1>
+        <p class="intro">A webcam prototype that combines computer vision, custom neural networks, and local text generation to deliver a spoken joke.</p>
+        <a class="button" href="#pipeline">Explore the pipeline <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="terminal">
+        <figcaption><span class="dot" aria-hidden="true"></span> Scripted demo</figcaption>
+        <p class="command"><span aria-hidden="true">$</span> python cvEyes.py --sample</p>
+        <dl>
+          <div><dt>Expression</dt><dd>Surprise</dd></div>
+          <div><dt>Age estimate</dt><dd>24</dd></div>
+          <div><dt>Dataset class</dt><dd>M</dd></div>
+        </dl>
+        <blockquote>“That face says you just learned the syllabus has a sequel.”</blockquote>
+        <p class="terminal-note">Fictional labels and a scripted line</p>
+      </figure>
+    </section>
+
+    <section class="section" id="pipeline" aria-labelledby="pipeline-title">
+      <p class="eyebrow">Architecture</p>
+      <h2 id="pipeline-title">From webcam frame to punchline</h2>
+      <ol class="pipeline">
+        <li><h3>Detect &amp; crop</h3><p>An OpenCV Haar cascade detects faces. Each crop becomes a normalized 48 × 48 grayscale input.</p></li>
+        <li><h3>Run two CNNs</h3><p>A three-block CNN scores seven expressions. A second CNN shares convolutional features across age regression and binary dataset-label heads.</p></li>
+        <li><h3>Generate locally</h3><p>On request, Ollama sends the expression label to Llama 3 on the same machine. pyttsx3 can read the line aloud.</p></li>
+      </ol>
+    </section>
+
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div>
+        <p class="eyebrow">Training results</p>
+        <h2 id="results-title">Validation was noisy</h2>
+        <p>An archived expression run peaked at roughly 59% validation accuracy. The course scripts record no held-out test score. The age and binary-label model also showed swings in validation loss.</p>
+        <p>Lighting and pose affect the webcam predictions. The model outputs describe learned dataset labels and cannot establish how someone feels or identifies.</p>
+      </div>
+      <figure class="plot">
+        <a href="assets/expression-training.png"><img src="assets/expression-training.png" width="1795" height="736" alt="Archived expression-model charts. Training accuracy rises to about 55%, and validation accuracy fluctuates near 59% at its highest. Both loss curves trend downward."></a>
+        <figcaption>Archived expression training and validation curves</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>Marcel · University AI project</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
